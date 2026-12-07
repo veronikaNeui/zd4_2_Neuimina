@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">CriminalIntent</string>
+    <string name="crime_title_hint">Введите название преступления</string>
+    <string name="crime_title_label">НАЗВАНИЕ</string>
+    <string name="crime_details_label">ДЕТАЛИ</string>
+    <string name="crime_solved_label">Раскрыто</string>
+    <string name="crime_category_label">КАТЕГОРИЯ ПРЕСТУПЛЕНИЯ</string>
+    <string name="recipient_surname_label">ФАМИЛИЯ ПОЛУЧАТЕЛЯ</string>
+    <string name="recipient_surname_hint">Введите фамилию получателя</string>
+
+    <string name="new_crime">Новое преступление</string>
+    <string name="crime_suspect_text">ВЫБРАТЬ ПОДОЗРЕВАЕМОГО</string>
+    <string name="crime_call_text">ПОЗВОНИТЬ ПОДОЗРЕВАЕМОМУ</string>
+    <string name="send_info_text">ОТПРАВИТЬ ИНФОРМАЦИЮ</string>
+    <string name="crime_report_text">ОТПРАВИТЬ ОТЧЁТ О ПРЕСТУПЛЕНИИ</string>
+    <string name="recipient_list_text">СПИСОК ПОЛУЧАТЕЛЕЙ</string>
+    <string name="send_report">Поделиться текстом</string>
+
+    <string name="responsible_person">Неуймина</string>
+
+    <string-array name="crime_categories">
+        <item>Административные</item>
+        <item>Уголовные</item>
+        <item>Финансовые</item>
+    </string-array>
+
+    <string name="crime_list_header">Registered Crimes</string>
+
+    <string name="back_button">Back</string>
+
+    <!-- Snackbar сообщения -->
+    <string name="snackbar_solved">Crime marked as solved!</string>
+    <string name="snackbar_unsolved">Crime marked as unsolved</string>
+    <string name="snackbar_cancel">CANCEL</string>
+    <string name="snackbar_action_cancelled">Action cancelled</string>
+
+    <!-- Сообщения об ошибках валидации -->
+    <string name="error_empty_title">Please enter a title for the crime</string>
+    <string name="error_not_solved">Please check the Solved checkbox</string>
+    <string name="error_empty_title_and_not_solved">Please enter a title and check Solved</string>
+
+    <!-- Дата -->
+    <string name="date_picker_hint">Select date</string>
+</resources>
